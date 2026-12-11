@@ -35,3 +35,17 @@ Desenvolvimento: Jean Alexander Waiss Lima
 Áudio (Música de Fundo): Música livre de direitos autorais (BGMusic).
 
 Sprites: Formas geométricas nativas da Unity e animações criadas via código C#.
+
+IMAGENS DO GAME, FASES E EXPLICAÇÕES
+
+<img width="886" height="345" alt="image" src="https://github.com/user-attachments/assets/14069ae4-d373-4dd5-997b-a218a78604bf" />
+<img width="898" height="287" alt="image" src="https://github.com/user-attachments/assets/ef729037-c65b-4a8d-b028-acbb40d6c316" />
+<img width="898" height="334" alt="image" src="https://github.com/user-attachments/assets/4e191783-d2da-4c88-a4da-97401c20008e" />
+<img width="894" height="357" alt="image" src="https://github.com/user-attachments/assets/e26fd9ac-544e-4e44-958e-4b93012f4553" />
+<img width="886" height="341" alt="image" src="https://github.com/user-attachments/assets/e956709f-2ff4-42d6-bee8-06b2399c7359" />
+<img width="203" height="114" alt="image" src="https://github.com/user-attachments/assets/76169f9c-dfca-4c4d-a340-b80dfd1eb049" />
+
+
+
+
+
